@@ -23,6 +23,7 @@ public class PatientFacade {
             throw new IllegalStateException("Facade cannot register null InsuredPatientObject or a regular patient with null id");
         }
         System.out.println("Insured patient with id " + id + " has been registered");
+        System.out.println("[LOG2] Registering regular patient: " + id);
         return patient;
     }
 }
